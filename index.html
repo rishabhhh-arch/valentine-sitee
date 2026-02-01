@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Very Serious Question ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Video Screen -->
+<div id="videoContainer" class="screen">
+
+    <button id="startBtn">Tap to start ❤️</button>
+
+    <video id="introVideo" playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+
+<!-- Question Screen -->
+<div id="mainContent" class="screen hidden">
+
+    <h1>Will you THE Shambhavi Shandilya Srivastava be my Valentine? ❤️</h1>
+
+    <div class="slideshow">
+        <img id="slide" src="photo1.jpg">
+    </div>
+
+    <div class="buttons">
+        <button onclick="yesClicked()">YESSSSS</button>
+        <button onclick="noClicked()">NOOOOOO</button>
+    </div>
+
+</div>
+
+<!-- YES Screen -->
+<div id="yesScreen" class="screen hidden">
+
+    <h1>yayyyy thank you sooo muchhh 😍</h1>
+    <h2>you will not regret it 💌</h2>
+
+    <div class="envelope" onclick="openLetter()">
+        <div class="flap"></div>
+
+        <div class="letterPaper">
+
+            <h3>for you</h3>
+
+            <p>
+             okay first of all thank you my baby for saying yes i love youu soo soo muchh, i promise to try everyday something
+             new to make bring that cute laugh of yours and make you smile. you are my whole world and i will make you feel like that
+             everyday. happy valentine's day my cutie, to many more in the future ❤️
+            </p>
+        </div>
+    </div>
+
+    <p class="tapText">Tap the envelope 💕</p>
+
+</div>
+
+<!-- NO Screen -->
+<div id="noScreen" class="screen hidden">
+    <h1>Ehhhh wrong answer</h1>
+    <h2>Try again sexy 😘</h2>
+    <button onclick="goBack()">Try Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
